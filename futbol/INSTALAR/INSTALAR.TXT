@@ -1,0 +1,60 @@
+
+
+
+
+                    GESTOR DEL CAMPEONATO NACIONAL DE LIGA
+
+                                  Versi¢n 1.0
+
+                   Copyright, (c), 1996, Jaime G¢mez Obreg¢n
+
+
+
+       * ATENCION: Lea ¡ntegramente este documento.
+                   Contiene informaci¢n importante sobre la instalaci¢n.
+
+
+
+
+
+   El programa de instalaci¢n extraer  los siguientes m¢dulos en su
+   disco duro :
+
+           . El Gestor del Campeonato Nacional de Liga.
+           . El Gestor de Emparejamientos.
+
+   Para su correcto funcionamiento, son necesarios los siguientes
+   elementos :
+
+           . Raton.
+           . Tarjeta gr fica VGA.
+           . xxxk de memoria RAM.
+           . xxxk de memoria extendida (XMS).
+           . 2 Mb de espacio libre en el disco duro.
+
+    Aunque no es imprescindible, es muy recomendable tener instalado un
+    cach‚ de disco. Este tipo de software contribuye a hacer mucho m s
+    r pida la ejecuci¢n del programa.
+
+    El manejo del programa de instalaci¢n es sencillo. Consta de una
+    sola pantalla dividida en tres partes o zonas. En la primera se 
+    encuentra el Men£, con cuatro opciones. A su derecha se encuentra la 
+    segunda zona, que contiene informaci¢n est tica sobre su sistema. La 
+    tercera zona se encuentra en la parte inferior de la pantalla y contiene 
+    los directorios de la instalaci¢n.
+    Si esta £ltima informaci¢n es correcta, podr  pinchar sobre la primera
+    opci¢n del men£ ("Comenzar la instalaci¢n") para comenzar la extracci¢n
+    de los archivos.
+    Si por el contrario, el nombre de los directorios es erroneo, o desea
+    realizar la instalacion en otra unidad o directorio, piche sobre la
+    segunda opcion del men£ ("Cambiar par metros"). Al hacer esto, el
+    programa le pedir  que introduzca un nuevo camino (path) tanto para
+    el destino de los archivos como para el origen.
+
+    Para cualquier sugerencia o comentario sobre el programa, dir¡jase
+    a la direccion del autor :
+
+           Jaime G¢mez Obreg¢n
+           Apartado de Correos, 199
+           Santander, ESPA¥A
+           -----------------
