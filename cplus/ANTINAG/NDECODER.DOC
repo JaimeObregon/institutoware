@@ -1,0 +1,130 @@
+
+                   Another Nagravision Static Image Decoder.
+                  -------------------------------------------
+
+                               By Mr.Mx. 1996.
+                              -----------------     
+
+
+About the program:
+------------------
+
+    Well this software is high inspired in T.Cebrian's sample source
+    code. I get the idea and speed it two much as I could in this first
+    attempt (speed multiplied by a factor 2). I am using my own image
+    and video libraries in Protected mode (currently under development),
+    also the decoder thing is a fast version in fast c code coded from
+    scratch :).
+
+    Toni Cebrian's source code is included, and a doc about all this stuff.
+    I recommed it to be read first if you want to know how this code works.
+
+    Toni used the portable gray scale bitmap.(PBM) and I use one 
+    included in my image library (current support for PCX,RAW,BMP and
+    JPEG sooner :)  : the RAW image format. This format is mainly used
+    by Image Alchemy and other graphics software. I recommed Alchemy,
+    because is the best tool for converting/porting/processing images
+    under a DOS prompt. :)
+
+    If you want to test Toni's decoder ANTINAG.EXE you need a PGM source
+    image (not supplied for zip size reasons ;). If Alchemy is handy,
+    convert the raw image included to PGM format by issuing:
+
+                 >Alchemy encoded.raw -k
+
+    Take care that -k is lowercase.
+
+    Tip: To watch any image with Alchemy just issue:
+
+                 >Alchemy theimagefile -v
+
+    or           >Alchemy theimagefile -V[resolution]  for scaling image
+    to any desired and supported resolution. I.E: for viewing on a standard
+    VGA 320x200 256 colours:
+
+                 >Alchemy theimagefile -V320
+                                            
+
+How to use:
+-----------
+
+    That's so easy.. I supplied an encoded grayscale image so you can
+    issue this:
+
+                > NDECODE encoded.raw
+
+    Now follow the instructions, watch the input, decode, watch process
+    time, and watch the output. :)
+
+    If no Skipfactor is supplied, image is decoded at "high precission".
+    That's by exploring every point of all the lines of the source.
+
+    If you issue a skipfactor of 2, then one point is skipped, and less
+    calculations are made per line.
+
+    If you issue a skipfactor of 3, then two point is skipped, and so..
+
+    Until a skipfactor of 5, all output may be acceptable, but you could
+    try higher values 'til 20 (limited ad hoc :) to see how the decoded
+    thing is more and more scrambled and unusable.. :))
+
+    Well this is my time measurament under a i486 DX2 66Mhz:
+
+        Skipfactor 1 ->  5.57 s. (default) Max quality.
+        Skipfactor 2 ->  2.86 s.
+        Skipfactor 3 ->  1.96 s.
+        Skipfactor 4 ->  1.51 s.
+        Skipfactor 5 ->  1.24 s.
+
+    Would be nice to measure it under the newer 2 proccesors based boards,
+    and compare results... may be sooner than i could realize.. :-)
+
+A Word about quality:
+--------------------
+
+    Aha! This is a real problem... well if we want REAL PRECISSION we must
+    perform DOUBLE calculations. But is possible, but this will need forcely
+    very very very Computing Power... at this time my algorithm only executes
+    adds and subs, no multiply is used.
+    The decoded output depends, with this speedy decoder, on how rich is the
+    input, so you may spect errors, from a few to a undesirable count. The
+    likeness from original source, allways be high, but splits and mirror :-?
+    effects could appear any time.
+
+End Words:
+-----------
+
+    Ok.. you may think it's illegal or not.. sorry but i won't say any
+    about this, because i'm not a layer... so judge yourself!! ... O;-)
+
+How to contact:
+---------------
+
+    For Toni's address read ANTINAG.DOC.
+    To contact me you may try cosys@cybercom.es with subject: NDECODER.
+
+Next Releases?:
+---------------
+
+    Well, this thing is only a simple seed of what a realtime decoder
+    could be in the future... just is needed a Video digitizer with it's
+    SDK, an audio card (decoding NagraV audio is trivial), and very very
+    important... a VERY VERY FAST PC... (or whatever bug else or combination)
+
+    One solution is so simple: Just record video data to a file (AVI,MPEG
+    etc..)  and decode it for see it later... :))
+
+Last words but VERY IMPORTANT:
+------------------------------
+
+    This package is Freeware.  You may use, copy and distribute this
+    package, under the following conditions:
+
+      o Don't modify the files in this package in any way.
+      o Only distribute the original package, with all files included.
+
+    YOU ARE USING THESE PROGRAMS AT YOUR OWN RISK!  THE AUTHOR
+    IS NOT LIABLE FOR ANY DAMAGE CAUSED BY THE USE OF THIS SOFTWARE.
+    IF YOU ARE NOT SURE ABOUT THIS, OR IF YOU DON'T ACCEPT THIS,
+    THEN DO NOT USE THIS SOFTWARE ANYWAY.
+
