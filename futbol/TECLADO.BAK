@@ -1,0 +1,91 @@
+{$O-,V-}
+UNIT Teclado;
+(**) INTERFACE (**)
+USES Dos;
+{TYPE String15 = String[15];}
+  FUNCTION EsExtendido : Boolean;
+  FUNCTION ReadKeyEnh : Word;
+  FUNCTION KeypressedMej : Boolean;
+{  PROCEDURE LimpiarBuffer;}
+  FUNCTION KeyPressedMasRapida : Boolean;
+
+(**) IMPLEMENTATION (**)
+{CONST
+  TecComienzo = $1E;}
+VAR
+  CambioEstado : Byte ABSOLUTE $40:$17;
+{  TecCabeza    : Word ABSOLUTE $40:$1A;}
+{  TecCola      : Word ABSOLUTE $40:$1C;}
+ { TecBuff      : ARRAY[0..15] OF Word ABSOLUTE $40:TecComienzo;}
+{  OldKeyVec    : Pointer;}
+
+  FUNCTION EsExtendido : Boolean;
+  VAR Estadode16 : Byte;
+  BEGIN
+    EsExtendido := FALSE;
+    ASM
+      MOV AH, 12h
+      INT 16h
+      MOV Estadode16, AL
+    END;
+    IF Estadode16 <> CambioEstado THEN Exit;
+    CambioEstado := CambioEstado XOR $20;
+    ASM
+      MOV AH, 12h
+      INT 16h
+      MOV Estadode16, AL
+    END;
+    EsExtendido := Estadode16 = CambioEstado;
+    CambioEstado := CambioEstado XOR $20;
+  END;
+
+  FUNCTION ReadKeyEnh : Word; Assembler;
+  ASM
+    MOV AH, 10h
+    INT 16h
+  END;
+
+  FUNCTION KeypressedMej : Boolean; Assembler;
+  ASM
+    MOV AH, 11h
+    INT 16h
+    MOV AX, 0
+    JZ @NoKey
+    INC AX
+    @NoKey:
+  END;
+                            {
+  PROCEDURE LimpiarBuffer;
+  BEGIN
+    ASM CLI END;
+    TecCabeza := TecComienzo;
+    TecCola := TecComienzo;
+    ASM STI END;
+  END;
+                             }
+  FUNCTION KeyPressedMasRapida : Boolean; Assembler;
+  ASM
+    PUSH DS
+    MOV AX, 40h
+    MOV DS, AX
+    CLI
+    MOV AX, [1Ah]
+    CMP AX, [1Ch]
+    STI
+    MOV AX, 0
+    JZ @NoPress
+    INC AX
+    @NoPress:
+    POP DS
+  END;
+
+BEGIN
+  {$IFOPT O+}
+  FALLA AQUI  -- no debe usarse la directiva O+
+  {$ENDIF}
+  IF NOT EsExtendido THEN
+    BEGIN
+      MEM[CSeg : Ofs(ReadKeyEnh)+1] := $00;
+      MEM[CSeg : Ofs(KeypressedMej)+1] := $01;
+    END;
+END.
