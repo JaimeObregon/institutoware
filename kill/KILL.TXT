@@ -1,0 +1,160 @@
+
+  ÛÛ  ÛÛ ÛÛ ÛÛ   ÛÛ    ÛÛÛÛÛÛ ÛÛ  ÛÛ ÛÛÛÛÛ  ÛÛÛÛÛÛ ÛÛÛÛÛÛ ÛÛÛÛÛ ÛÛÛÛÛ ÛÛ  ÛÛ
+  ÛÛ ÛÛ  ÛÛ ÛÛ   ÛÛ      ÛÛ   ÛÛ  ÛÛ ÛÛ     ÛÛ     ÛÛ  ÛÛ ÛÛ    ÛÛ    ÛÛ ÛÛ
+  ÛÛÛÛ   ÛÛ ÛÛ   ÛÛ      ÛÛ   ÛÛÛÛÛÛ ÛÛÛ    ÛÛ ÛÛÛ ÛÛÛÛÛÛ ÛÛÛ   ÛÛÛ   ÛÛÛÛ
+  ÛÛ ÛÛ  ÛÛ ÛÛ   ÛÛ      ÛÛ   ÛÛ  ÛÛ ÛÛ     ÛÛ  ÛÛ ÛÛ ÛÛ  ÛÛ    ÛÛ    ÛÛ ÛÛ
+  ÛÛ  ÛÛ ÛÛ ÛÛÛÛ ÛÛÛÛ    ÛÛ   ÛÛ  ÛÛ ÛÛÛÛÛ  ÛÛÛÛÛÛ ÛÛ  ÛÛ ÛÛÛÛÛ ÛÛÛÛÛ ÛÛ  ÛÛ
+  
+                                version 1.0
+                                                  
+                       ÚÄÄÂÄÂÄÄÂÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ¿
+                       ÃÄÄÙ ÀÄÄÅÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ´
+                       ÃÄÄ¿ ÚÄÄÅÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ´
+                       ÃÄÄÁÄÁÄÄÁÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ´
+                       ÃÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ´
+                       ÃÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ´
+                       ÀÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÙ
+                                                  
+
+ÚÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ¿
+³ *oBJECT OF THE GAME and *hOW TO PLAY...                                    ³
+ÀÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÙ
+The object of the game is to kill as many greek people as you can. Of course,
+you can shot both greek boys and greek girls. But, HOW?. To kill the people
+you must use the mouse. Your mouse pointer will become a cross and you should
+put it over a greek and click with your mouse's left button. When you start
+the game, there will be three cards displayed. After a pair of seconds, the
+cards will be turned and you will see three images. They can be an spaniard,
+an italian, or a greek. You should move your mouse and click AS FAST AS you
+can. Every time is a bit harder (shorter time).
+
+Each time you kill a greek, you will earn points. The amount of points you
+earn depends of the quality and quantity of the greek you killed (in some
+images there is more than one person). It is important to kill the greek
+teacher, if you kill him, you will earn 666 points and an EXTRA LIFE.
+
+But, BE CAREFUL, do not kill spaniards or italians or you will loose 250
+points. Each time your points are below zero, you will loose a life. It is
+important not to kill JAIME or DANIEL, because in this case you will loose
+1725 ponts. JAIRO is a particular kind of spaniard :-) who is EVERYWHERE. If
+you shoot him, you will loose ONLY 150 points.
+
+We wish you enjoy the game. Good luck and
+                                          ...KILL 'EM ALL !!
+
+ÚÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ¿
+³ *iNFORMATION...                                                            ³
+ÀÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÙ
+The game was programmed in Santander (SPAIN) by JAIME. The main idea was from
+DANIEL and JAIME. The photographs were taken by SARA GARCIA in the Spanish
+Meeting. The font and the graphics were made by JAIME. JAIRO gave Moral and
+Psycological Support (M&PS). 
+
+This is "SOFTWARE INUTIL, S.A." (In english is something like "USELESS 
+SOFTWARE, INC." and we like making all the programs that nobody wants.
+
+This game is not a code master-piece. It's very bad programmed and I thing I
+could do far better things. :d
+
+All the program was made on a 486DX4-100MHz, 8Mb RAM. (snif)
+(If you want a better program, send me Pentum Pro and/or 32 Mb. of RAM to the
+address at the end of this document.)
+Software used:
+- programmed in Turbo Pascal 7.0 and assembler.
+- graphics and photographs made/retouched with GRAPHICS WORKSHOP FOR DOS,
+  MVP PAINT.
+- the sound files were recorded using Microsoft Windows 3.1 SOUNDREC.EXE
+  and Creative Labs WAVE STUDIO. (snif)
+- this silly text written in Turbo Pascal editor and the DOS EDIT program.
+  (snif)
+During the coding (programming) I heard music of the following groups: DEF
+CON DOS, EXTREMODURO, LOS SUAVES, KTULU, SOZIEDAD ALKOHOLIKA, BARRICADA, MIKE
+OLDFIELD (snif), KDK, NEGU GORRIAK & MANO NEGRA. They gave the necesary
+psicological support. Only mineral water was drunk during the coding. I
+didn't drink tequila, nor whisky, nor vodka, nor acid. No animal was injuried 
+or killed during the coding-time (except the coder itself). 
+
+Beta Testing by JORGE PEREZ, SOLIS & PABLO PATXEKO. 
+
+ÚÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ¿
+³ *gREETINGS...                                                              ³
+ÀÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÙ
+I want to greet all the italians, and GREEKS that we met in the project.
+Also we want to greet the following:
+
+P.D.M.                 -> "Has marcado un hito."
+Manuel P‚rez "Grafos"  -> "¨D¢nde est n tus amigos? ENCERRADOS SIN MOTIVO"
+Pablo Patxeko          -> "Ay la hostia."
+Daniel Sol¡s           -> "Daniel se nos va. Espa¤a va mal"
+Jorge P‚rez            -> "No pensaba dejarte los CD-ROMs de mi primo"
+and the rest.
+
+ÚÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ¿
+³ *oTHER PROGRAMS FROM ®SOFTWARE INUTIL, S.A.¯...                            ³
+ÀÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÙ
+-BAT 2 COM. Converts DOS Batch files (.BAT) into DOS Command files (.COM).
+ Only BATs until 200 lines.
+-CUTRIS. Nice tetris-like game with techno music. Nice graphics. VGA 256 
+ colors. Supports a lotsa soundcards.
+-SPY. Resident 1K TSR wich writes down on a file every command you type in a
+ background & silent mode. Nice to see what your family puts on the 
+ computer. ;)
+
+ÚÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ¿
+³ *aBOUT THE SOUND EFFECTS...                                                ³
+ÀÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÙ
+The game has no music, but there are some nice sound effects sampled from
+the following disks.
+
+SND  GROUP                 DISK                        SONG
+-----------------------------------------------------------------------------
+ 1   BARRICADA             Insolencia                  Nada
+ 2   SOZIEDAD ALKOHOLIKA   ...Y ese que tanto habla    Jaulas de tierra
+ 3   KTULU                 Confrontaci¢n               ...Justicia?
+ 4   DEF CON DOS           Alzheimer                   ¨Qu‚ dice la gente? IV
+ 5   ACCEPT                Accept                      Accept
+ 6   SOZIEDAD ALKOHOLIKA   ...Diversiones?             Furra, furra
+ 7   NEGU GORRIAK          Salam, agur                 MTV antenatik at
+ 8   K.D.K                 El gran hermano viene       Kantabria
+                           de visita
+ 9   EXTREMODURO           Iros todos a tomar por      Live concert
+                           el culo
+
+- The "PUAGG" Sound made by JAIME (snif) recorded with a shit of microphone.
+- The "SNIFF" Sound made by JAIME (snif) recorded with a shit of microphone.
+  
+
+ÚÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ¿
+³ *hOW TO CONTACT...                                                         ³
+ÀÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÙ
+You can write to the following address:
+->  JAIME GOMEZ
+->  Valdenoja, 38. Blq-I, 3§ C
+->  39012 SANTANDER
+->  SPAIN
+If you want to improve this version of the game, you can send a disk with the
+scanned photograph(s) of the one(s) you want to appear in KILL THE GREEK.
+You can also render your camera-taken photographs into a KODAK PHOTO-CD and
+copy them on a disk.
+You can send photos in any format, in any resolution and in any dimensions.
+Let us give you some ideas:
+  - Photos of your TEACHERS.
+  - Photos of your POLITICIANS of your country.
+  - Photos of your FAMILY.
+  - Photos of TERRORISTS and PUBLIC ENEMIES.
+  - Photos of people you hate.
+  - Photos of people you like.
+  - Photos of JAIRO.
+If you send a photo of one of the above, we will add it to the game. Of 
+course you can send too money, food, drugs, records, girls and/or clothes.
+
+ÚÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ¿
+³ *mORAL MESSAGE and *lEGAL STUFF...                                         ³
+ÀÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÙ
+This game is a joke. Our purpouse is only fun. We don't want to hurt anybody.
+If you are a greek you should excuse us. Maybe after a pair of moths we
+release 'KILL THE SPANISH, THE FINAL JUDGE' or "DESTROY JAIRO, THE
+CONFRONTATION". We want no troubles, so do not write to the address above if
+you are gonna tell us that this is not fair...
+Please, do not copy this program to a person who was not in the project.
+(he/she will not understand a thing!).
