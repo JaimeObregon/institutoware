@@ -1,0 +1,28 @@
+Program LetrasDemo;
+
+Uses
+  Dos, Crt, Graph;
+
+Procedure InicializaGraficos;
+  var
+    Driver, Mode                 : Integer;
+  begin
+    Driver := Detect;
+    Mode := Detect;
+    InitGraph(Driver, Mode, '');
+  End;
+
+Begin
+
+  InicializaGraficos;
+  Size := ImageSize(0, 0, 100, 100);
+GetMem(P, Size);
+GetImage(10, 20, 30, 40, P^);
+Readln;
+ClearDevice;
+PutImage(100, 100, P^, NormalPut);
+Readln;
+CloseGraph;
+
+
+End.
