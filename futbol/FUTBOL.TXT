@@ -1,0 +1,340 @@
+Introducci¢n
+Mensajes de Error
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+GESTOR DEL
+CAMPEONATO
+NACIONAL DE LIGA
+Versi¢n 1.0
+Abril de 1.996
+
+Copyright, (c), 1.996, Jaime G¢mez Obreg¢n
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+CONTENIDOS
+
+1.- Objetivo.
+2.- Requerimientos.
+3.- Posibles Fallos.
+4.- Manejo del programa.
+5.- El Gestor de Actualizaciones.
+6.- Sobre el shareware.
+7.- Caracter¡sticas e informaci¢n sobre nuevas versiones.
+8.- Informaci¢n sobre los ficheros
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+1.- OBJETIVO
+El objetivo del programa es permitir un seguimiento exhaustivo del Campeonato
+Nacional de Liga mediante un interfaz sencillo e intuitivo. Para ello, el programa
+se sirve £nicamente de los resultados de los encuentros que el usuario introduce al
+finalizar la jornada. Partiendo de estos datos el programa confecciona todas las
+clasificaciones, tablas, estad¡sticas, gr ficas e informacion adicional necesaria
+para el seguimiento. Se ha puesto especial incapi‚ en mostrar toda esta
+informaci¢n de la manera mas sencilla y vistosa posible.
+
+
+2.- REQUERIMIENTOS
+Para que el programa funcione correctamente, son necesarios los siguientes
+elementos:
+  . Raton u otro dispositivo semejante.
+  . Tarjeta gr fica VGA o 100% compatible.
+  . 160k de memoria RAM.
+  . 210k de memoria extendida (XMS).
+  . 2 Mb de espacio libre en el disco duro.
+La velocidad es un factor importante durante la ejecucion del programa. Para
+obtener un rendimiento ¢ptimo, no deber¡a ser inferior a 66 MHz. Tambien es
+aconsejable tener instalado un cache de disco que optimice los accesos y las
+operaciones de lectura/escritura, como el Smartdrv que acompa¤a al MS-DOS.
+
+3.- POSIBLES FALLOS
+Pese haber sido probado en varios ordenadores y en todos con resultado
+satisfactorio, incluso bajo Windows 3.1, no se pueden descartar fallos con
+configuraciones raras o muy limitadas. Debido a esto, el autor no se hace
+responsable de ningun tipo de da¤o causado directa o indirectamente por este
+programa.
+
+Equipos en que ha sido testeado:
+  . 486DX4 100 Mhz. Adaptador Gr fico Trident 9600
+  . Pentium 75 Mhz. Adaptador Gr fico Cirrus Logic ??
+
+4.- MANEJO DEL PROGRAMA
+El manejo se realiza integramente mediante un rat¢n u otro dispositivo
+semejante. El teclado esta inhabilitado durante casi la totalidad del programa,
+y las pulsaciones de teclas seran desechadas salvo en contadas ocasiones,
+incluyendo Crtl-Break y Crtl-Alt-Del.
+Tambien es util saber que el programa posee un protector de pantalla, que oscurecer 
+el monitor cuando no se este moviendo el cursor del rat¢n durante un periodo de
+tiempo. La duraci¢n de este periodo de inactividad se puede alterar desde la opcion
+"Configurar" del Men£ Principal. Para volver al modo normal de trabajo, basta con
+mover de nuevo el cursor del rat¢n y la pantalla reaparecer .
+
+El menu principal
+Al entrar en el programa, vemos el Menu Principal. Esta pantalla consta
+de tres zonas. La primera, situada a la derecha, tiene cinco botones,
+cada uno de ellos, excepto el ultimo, abre una nueva pantalla. Estas
+opciones son :
+  Clasificaci¢n
+  Partidos
+  Estadisticas
+  Comparar equipos
+  Salir al DOS
+La segunda zona de la pantalla, llamada "Equipo preferente", posee 22
+botones con cada uno de los equipos en primera division. Al pinchar
+sobre uno de estos botones, se asignara a ese equipo un trato preferente
+en el resto del programa. Ese trato consiste en ser destacado con un
+color mas luminoso en algunas opciones como "Clasificacion" o
+"Partidos". La tercera zona de la pantalla, situada en el borde inferior
+derecho, contine un indicador rojo que representa el estado actual de la
+liga. A medida que las jornadas pasan, esta barra ira creciendo,
+permitiendo al usuario hacerse una idea gr fica de las jornadas que han 
+pasado desde que comenzo el campeonato. Sobre
+este indicador, se encuentra informaci¢n textual sobre el numero de 
+jornadas de
+las que el programa tiene resultados y el numero de jornadas hasta las 
+que se tienen definidos los emparejamientos.
+
+La opcion "Clasificaci¢n"
+Este boton del menu principal activa una pantalla con la 
+clasificacion actual del campeonato. Esta se encuentra en la 
+parte izquierda de la pantalla, y consta de cuatro columnas. La 
+primera indica los puntos que el equipo ha conseguido hasta
+la jornada actual. En las tres siguientes, llamadas "P.G", "P.E" y 
+"P.P", se muestra el numero de partidos ganados, perdidos y 
+empatados respectivamente. A la derecha de la tabla se encuentra 
+un cuadro est tico con el numero de goles que se han marcado en 
+toda la liga y, debajo, los que se han marcado en la jornada 
+actual. Bajo estos datos, se encuentran dos botones que permiten 
+variar la jornada de la que estamos viendo la clasificaci¢n. 
+Usando estos botones podemos ver las clasificaciones de otras
+jornadas y establecer conclusiones sobre la marcha de un equipo.
+
+La opci¢n "Partidos"
+La segunda opcion del menu principal, Partidos", tiene una doble 
+funci¢n. La primera es permitir la introduccion de los resultados 
+de los encuentros jornada a jornada. Para hacer esto, basta con 
+pinchar en el resultado actual de un partido. Inmediatamente 
+aparecera un recuadro con numeros del cero al nueve, desde los 
+cuales podremos alterar el resultado del partido. Es importante 
+saber que los resultados introducidos se almacenan en disco s¢lo 
+al pulsar el boton "Regresar". Al hacer esto, automaticamente 
+todos los datos, estadisticas y clasificaciones del programa son 
+alterados y se generan los nuevos. Al introducir un resultado en 
+una jornada en la que antes no se tenian (estaban todos los 
+partidos con resultado (0 - 0), se incrementa autom ticamente el 
+contador interno de jornadas jugadas, lo que repercutir  en el 
+indicador horizontal de la parte inferior del menu principal y en 
+el resto de las opciones en que sea necesario. La segunda funcion 
+de esta pantalla es permitir repasar los resultados de jornadas 
+anteriores, permitiendo hacerse una idea al usuario de la marcha
+de los conjuntos.
+En la parte baja de esta pantalla se encuentran dos importantes 
+botones. El primero, "Buscar", nos llevar  a una pantalla con 
+dos columnas con los 22 equipos. Si pinchamos dos equipos, uno 
+en cada columna, podremos ver en el cuadro de la derecha 
+cuando se disputar , o se ha disputado el partido entre los 
+equipos que hemos marcado, adem s del resultado si esta 
+disponible. El segundo de los botones de la pantalla "Partidos" es 
+el "Resultados". Al pinchar sobre el, tendremos acceso a otra 
+pantalla con un gran cuadro que contiene todos los resultados 
+disponibles hasta la fecha. La utilidad de esta pantalla es
+enorme a la hora de revisar resultados, ya que permite una vision 
+mas directa que con la opcion "Partidos" del Menu Principal.
+
+La opci¢n "Estadisticas"
+Esta opci¢n es una de las mas interesantes del programa. Permite
+ver de forma gr fica datos concretos sobre un equipo. Al pinchar 
+sobre su boton en el Menu Principal, veremos una pantalla 
+dividida en dos zonas. La primera contiene los 22 equipos de 
+primera divisi¢n. Tras pinchar en uno de ellos, accedemos a la
+segunda zona. En ella tenemos la posibilidad de elegir los datos 
+que queremos visualizar. Para ello, deberemos pinchar en uno de 
+los tres botones ("Trayectoria", "Goles" y "Puestos"). 
+El bot¢n de "Trayectoria" nos muestra un gr fico con la 
+trayectoria del equipo. En el eje horizontal se encuentran la 
+jornadas, desde la primera hasta la ultima disputada. En el eje 
+vertical se encuentran los puntos en juegos durante el 
+campeonato. Cuando el equipo seleccionado gana, la trayectoria 
+sube tres puntos, cuando empata uno, y cuando pierde queda 
+igual que la jornada anterior.
+El boton "Goles" har  aparecer otro gr fico, esta vez en el eje 
+vertical encontraremos los goles (del cero al nueve), y en el 
+horizontal, las jorandas. Los goles se muestran en forma de 
+grafico de barras. En cada jornada encontraremos dos barras, 
+representando cada una los goles marcados o los encajados, 
+segun lo que se indique en la leyenda de la parte inferior de la
+pantalla.
+La ultima opcion es "Puestos", y muestra de una manera 
+interesante y objetiva la situacion de un equipo en la tabla a 
+traves de las jornadas. De nuevo, la informacion nos es
+presentada en forma de grafico bidimensional. En el eje 
+horizontal encontramos las jornadas, y en el vertical, los posible 
+puestos del uno al veintidos que ha podido ocupar el
+equipo sometido a analisis.
+
+La opcion "Comparar equipos"
+La cuarta opcion del Menu Principal permite comparar casi 
+todos los datos de relevancia de dos equipos. Para ello basta con 
+seleccionar en los 22 botones verticales de la parte inferior de la
+pantalla los equipos que se quieren comparar. Al hacer esto se 
+asigna un color a cada equipo, que puede verse en el color de 
+fondo de la barra  horizontal que contiene los datos del equipo. 
+Sobre estas barras disponemos de toda la informacion necesaria 
+sobre los resultados, goles, victorias, etc de los equipos 
+seleccionados. En la parte superior de la pantalla
+
+6.- SOBRE EL SHAREWARE
+Este programa se distribuye como shareware. Las aplicaciones shareware
+no son un tipo de programa, sino un sistema de comercializacion asociado a
+cualquier tipo de software.  Frente al software "freeware", que se puede copiar y
+distribuir libremente, o al software de dominio p£blico, que tambien se puede
+modificar a voluntad de los usuarios, el "shareware" permite la copia y
+distribucion gratuita, pero bajo una serie de condiciones.
+El autor permite la libre distribuci¢n de esta versi¢n del programa por parte
+de cualquier persona o empresa, incluyendo CD-ROMs de recopilaci¢n,
+distribuidoras de shareware, sistemas de BBS o ...
+siempre
+y cuando se cumplan las siguientes condiciones :
+  La difusi¢n del programa ha de hacerse mateniendo todos los ficheros
+  intactos. Para mas informaci¢n sobre el tama¤o de estos, dirijase al
+  apartado 8 ("Informaci¢n sobre los ficheros").
+
+  En ningun caso la persona o empresa que lleve a cabo la distribuci¢n
+  de esta versi¢n shareware puede cobrar por ello, salvo una m¢dica cantidad
+  debido a gastos de produccion.
+
+  El distribuidor debe d
+
+
+Las condiciones que impone el autor de este
+programa para su distribuci¢n son las siguientes :
+  El usuario puede distribuir esta versi¢n del programa libremente,
+siempre y cuando no cobre por ello y no realize ninguna modificaci¢n en
+el programa.
+  Al adquirir esta versi¢n, el usuario dispone de un periodo de 30 d¡as
+para evaluarlo, si pasado este tiempo el programa no es de su
+satisfaccion, debera eliminarlo, o estara usando una copia ilegal. Si por
+el contrario le gusta el programa, y desea adquirir la version registrada,
+que carece de esta limitacion, debera enviar una suma de dinero al
+autor. A vuelta de correo, obtendr  la version registrada del programa.
+
+7.-CARACTERISTICAS E INFORMACION  OBRE NUEVAS VERSIONES
+Estas son las principales caracter¡sticas del programa :
+  Interfaz gr fico intuitivo, que proporciona un manejo sencillo usando
+  £nicamente el rat¢n.
+  Protector de pantalla.
+  Entorno configurable.
+  Posibilidad de visualizar la clasificaci¢n de todas las jornadas jugadas.
+  C¢moda introduccion de los resultados de cada jornada a traves del
+programa principal, o de forma masiva desde el Gestor de
+Emparejamientos.
+  Estad¡sticas detalladas de cada equipo : Goles a favor y en contra,
+rayectorias, puesto a traves del campeonato, promedio de goles por
+partido, etc.
+  Posibilidad de comparar las estad¡sticas de dos equipos.
+
+La futura existencia de nuevas versiones depende en gran parte del ‚xito de esta
+versi¢n shareware. Dependiendo del exito de esta version shareware (del
+numero de
+usuarios registrados), probablemente programe una segunda versi¢n. Entre las
+posibles mejoras que pueda incorporar a esta versi¢n destacan estas :
+  Salida de datos por impresora.
+  Soporte de "Partidos jugados", es decir, que permita continuar el
+seguimiento del camponato con equipos que no han disputado todos los
+partidos.
+  Permitir la entrada por medio de teclado, simulando el rat¢n con las
+teclas del cursor.
+No obstante, toda sugerencia, comentario o critica sera bienvenido.
+
+
+8.- INFORMACION SOBRE LOS FICHEROS
+Para el correcto funcionamiento del programa, es necesario que se encuentren
+todos los ficheros en el directorio activo, y que estos se encuentren integros.
+Para prevenir posibles infecciones v¡ricas o la circulacion de copias
+modificadas, asegurese de que los tama¤os de los ficheros son los siguientes :
+
+Fichero			Tama¤o
+---------------------------------------
+ICONOS          VGA       51.972 bytes
+INTRO           VGA      307.972   "
+LETRAS          VGA      264.452   "
+LIGA            EXE       77.888   "
+GEMP            EXE       45.632   "
+FUTBOL          FXD
+FUTBOL          CFG           11   "
+FUTBOL          DAT        2.772   "
+	8 archivos      xxx.xxx bytes
+
+En el caso de que alguno presente un tama¤o distino al arriba mencionado,
+hagase con una copia nueva del programa, ya que es posible que hayan sido
+alterados por un virus o se trate de una version ilegal modificada.
+
+
+
