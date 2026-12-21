@@ -206,3 +206,11 @@ En 1995 la revista «Solo Programadores» convocó un concurso de programación.
 Música MIDI. Este programa de 1994 para Windows 3.11 no es mío; lo encontré en un disquete o CD-ROM de alguna revista.
 
 Lo incluyo aquí porque lo pasábamos bien cambiando las letras de las canciones por versiones absurdas. Recuerdo que había que hacerlo con un editor hexadecimal y mucho cuidado de no alterar la estructura de los ficheros, que venían en un formato propio y, como casi todo en esa época, indocumentado.
+
+## CPLUS
+
+Todo un clásico «hacker» de los años 90: decodificar la señal de Canal Plus (Nagravision). Para ello me hice con una tarjeta sintonizadora de televisión y _software_ clandestino que lo hacía bastante bien, pero quería entender cómo lo hacía.
+
+Por algún disquete o CD-ROM de _shareware_ —en aquella época no tenía aún acceso a internet— llegó a mis manos esta herramienta que aseguraba hacerlo mediante la integral de correlación. Intenté implementarlo en Pascal, tirando rápidamente la toalla, pues mis matemáticas de instituto no me daban abasto. Ni mi paciencia, por lo que leo.
+
+Hacia el 2000, ya estudiante de _teleco_ en la universidad, paradójicamente me harté de integrales y recordé este asunto, aunque ya mis intereses habían virado a otros (ligar).
