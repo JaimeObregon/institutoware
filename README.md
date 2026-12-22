@@ -264,3 +264,15 @@ El juego consistía en disparar con el ratón a los griegos que aparecían aleat
 Lo programé en Turbo Pascal 7.0 y ensamblador. La documentación está íntegramente en mi pintoresco inglés de instituto. Las fotografías las había tomado nuestra compañera Sara durante el encuentro en España y las digitalicé con un rudimentario escáner que apareció por casa.
 
 Hoy sería delito.
+
+## Fútbol
+
+|                                    |                                    |                                    |
+| ---------------------------------- | ---------------------------------- | ---------------------------------- |
+| ![](./_screenshots/futbol_000.png) | ![](./_screenshots/futbol_001.png) | ![](./_screenshots/futbol_002.png) |
+
+Mi interés por el fútbol duró apenas unos meses de aquel año. Concretamente, los que tardé en programar esto. Antes y después he ignorado por completo este fenómeno social.
+
+El pomposamente denominado «Gestor del Campeonato Nacional de Liga» confecciona clasificaciones, estadísticas y gráficas con la trayectoria de cada uno de los 22 equipos a partir de los resultados que el usuario introducía a mano cada jornada.
+
+Lo programé en Turbo Pascal. Tenía su propio programa de instalación, cuatro tipografías de confección casera y hasta un salvapantallas.
