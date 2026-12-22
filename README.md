@@ -214,3 +214,17 @@ Todo un clásico «hacker» de los años 90: decodificar la señal de Canal Plus
 Por algún disquete o CD-ROM de _shareware_ —en aquella época no tenía aún acceso a internet— llegó a mis manos esta herramienta que aseguraba hacerlo mediante la integral de correlación. Intenté implementarlo en Pascal, tirando rápidamente la toalla, pues mis matemáticas de instituto no me daban abasto. Ni mi paciencia, por lo que leo.
 
 Hacia el 2000, ya estudiante de _teleco_ en la universidad, paradójicamente me harté de integrales y recordé este asunto, aunque ya mis intereses habían virado a otros (ligar).
+
+## Protect
+
+Otro programilla de aquellos que parcheaban los ejecutables de MS-DOS. Este les anteponía una pequeña rutina que, antes de ceder el control al programa, comprobaba la integridad del fichero mediante una suma de verificación (_checksum_).
+
+El objeto del invento, según reza el escuetísimo `PROTECT.DOC`, era impedir que corriesen los programas que hubieran sido alterados «por un malintencionado o por un virus».
+
+El tal «malintencionado», por lo que leo ahora en el propio ejecutable, era un compañero de gamberradas del instituto, cuyo nombre tuve a bien consignar en el binario para la posteridad. 😂
+
+En caso de detectarse una alteración, el departamento de asistencia técnica de SOFTWARE INÚTIL INTERNATIONAL se desvivía por ayudar al usuario con el siguiente mensaje:
+
+> Hey!, tronco, este programa ha sido modificado. Búscate la vida.
+
+Lo programé en febrero de 1998, con 16 años.
