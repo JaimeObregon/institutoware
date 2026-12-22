@@ -241,9 +241,9 @@ Aquí el que se jugaba la vida era el `AUTOEXEC.BAT`, aquel entrañable fichero 
 
 ## Okupa
 
-|                                   |                                   |
-| --------------------------------- | --------------------------------- |
-| ![](./_screenshots/okupa_000.png) | ![](./_screenshots/okupa_001.png) |
+|                                   |                                   |                                   |
+| --------------------------------- | --------------------------------- | --------------------------------- |
+| ![](./_screenshots/okupa_000.png) | ![](./_screenshots/okupa_002.png) | ![](./_screenshots/okupa_001.png) |
 
 Poco puedo contar de este protovideojuego que, a juzgar por las fechas de los ficheros, debí comenzar a programar en mayo de 1997, con 15 años.
 
