@@ -63,6 +63,16 @@ Adjuntaré a cada programa su código fuente… si lo conservo.
 
 Dejo los ficheros de texto (con extensiones `.TXT` y `.DOC`, fundamentalmente) con su codificación original de MS-DOS (CP437), por lo que el arte ASCII, tildes y otros caracteres especiales solo se apreciarán en DOSBox.
 
+## Cutris 1
+
+|                                     |                                     |                                     |
+| ----------------------------------- | ----------------------------------- | ----------------------------------- |
+| ![](./_screenshots/cutris1_000.png) | ![](./_screenshots/cutris1_001.png) | ![](./_screenshots/cutris1_002.png) |
+
+A mis tiernos quince años, durante mis vacaciones escolares navideñas de 1997, comencé a programar en Turbo Pascal mi Tetris Cutre, o Cutris. Por lo que leo en el historial de versiones que acompaña a su secuela, empecé haciéndolo en modo texto y el 4 de enero ya me había pasado a los 256 colores de la VGA. 😅
+
+¡Tenía hasta banda sonora! En `TETRIS.MSK` encuentro un módulo de ProTracker de cuatro canales y sugerente título «longing for techno2».
+
 ## Cutris 2
 
 |                                    |                                    |                                    |
