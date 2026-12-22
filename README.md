@@ -228,3 +228,13 @@ En caso de detectarse una alteración, el departamento de asistencia técnica de
 > Hey!, tronco, este programa ha sido modificado. Búscate la vida.
 
 Lo programé en febrero de 1998, con 16 años.
+
+## Ruleta
+
+«La Ruleta Rusa» es, según explica el propio programa, «una adaptación para PCs y compatibles del popular juego de mesa del mismo nombre». 🤣
+
+Aquí el que se jugaba la vida era el `AUTOEXEC.BAT`, aquel entrañable fichero necesario para arrancar adecuadamente el ordenador. Si al apretar el gatillo no se disparaba la bala, eras recompensado con una de las seis imágenes _sexys_ que extraje de algún comprometedor videojuego de la época 🙃. En caso contrario, el programa se cargaba tu `AUTOEXEC.BAT` y te daba el pésame en estos términos:
+
+> AUTOEXEC.BAT ha muerto. Es hora de comprar uno nuevo, pero no importa porque estaba muy viejo.
+
+¡No recomiendo ejecutar esto! 🙃
