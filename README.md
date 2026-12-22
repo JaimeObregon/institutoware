@@ -275,4 +275,4 @@ Mi interés por el fútbol duró apenas unos meses de aquel año. Concretamente,
 
 El pomposamente denominado «Gestor del Campeonato Nacional de Liga» confecciona clasificaciones, estadísticas y gráficas con la trayectoria de cada uno de los 22 equipos a partir de los resultados que el usuario introducía a mano cada jornada.
 
-Lo programé en Turbo Pascal. Tenía su propio programa de instalación, cuatro tipografías de confección casera y hasta un salvapantallas.
+Lo programé en Turbo Pascal, en 1995. Tenía su propio programa de instalación, cuatro tipografías de confección casera y hasta un salvapantallas.
