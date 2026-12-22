@@ -238,3 +238,15 @@ Aquí el que se jugaba la vida era el `AUTOEXEC.BAT`, aquel entrañable fichero 
 > AUTOEXEC.BAT ha muerto. Es hora de comprar uno nuevo, pero no importa porque estaba muy viejo.
 
 ¡No recomiendo ejecutar esto! 🙃
+
+## Okupa
+
+|                                   |                                   |
+| --------------------------------- | --------------------------------- |
+| ![](./_screenshots/okupa_000.png) | ![](./_screenshots/okupa_001.png) |
+
+Poco puedo contar de este protovideojuego que, a juzgar por las fechas de los ficheros, debí comenzar a programar en mayo de 1997, con 15 años.
+
+Deduzco que se trataba de _okupar_ algún inmueble de esta pintoresca ciudad que diseñé y en la que había una base militar, una catedral, un hospital psiquiátrico y una ferretería.
+
+Conservo algunos gráficos y hasta los originales vectoriales de los iconos, que dibujé con CorelDRAW 4. Del código fuente solo queda constancia de su existencia en `TURBO.DSK`, el fichero donde el IDE de Borland recordaba qué ficheros tenía uno abiertos al salir del entorno de desarrollo. Y allí sigue, casi treinta años después, la referencia a `C:\JAIME\PROGS\OKUPA\OKUPA.PAS`. 🥲
