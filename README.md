@@ -250,3 +250,17 @@ Poco puedo contar de este protovideojuego que, a juzgar por las fechas de los fi
 Deduzco que se trataba de _okupar_ algún inmueble de esta pintoresca ciudad que diseñé y en la que había una base militar, una catedral, un hospital psiquiátrico y una ferretería.
 
 Conservo algunos gráficos y hasta los originales vectoriales de los iconos, que dibujé con CorelDRAW 4. Del código fuente solo queda constancia de su existencia en `TURBO.DSK`, el fichero donde el IDE de Borland recordaba qué ficheros tenía uno abiertos al salir del entorno de desarrollo. Y allí sigue, casi treinta años después, la referencia a `C:\JAIME\PROGS\OKUPA\OKUPA.PAS`. 🥲
+
+## Kill
+
+|                                  |                                  |                                  |
+| -------------------------------- | -------------------------------- | -------------------------------- |
+| ![](./_screenshots/kill_000.png) | ![](./_screenshots/kill_001.png) | ![](./_screenshots/kill_002.png) |
+
+El recordado (por nadie) Kill The Greek. En 1997 participé en un intercambio escolar con estudiantes italianos y griegos en el marco del programa europeo Comenius. Y a mi compañero Dani y a mí se nos ocurrió esta peculiar contribución al hermanamiento de los pueblos de Europa.
+
+El juego consistía en disparar con el ratón a los griegos que aparecían aleatoriamente al voltear tres naipes. Disparar a un español o a una italiana —no había, por lo que fuere, italianos— suponía una penalización de 250 puntos. Salvo que el español en cuestión fuese Dani o yo, en cuyo caso la penalización ascendía a 1725 puntos. Las ventajas de ser el programador. 😂
+
+Lo programé en Turbo Pascal 7.0 y ensamblador. La documentación está íntegramente en mi pintoresco inglés de instituto. Las fotografías las había tomado nuestra compañera Sara durante el encuentro en España y las digitalicé con un rudimentario escáner que apareció por casa.
+
+Hoy sería delito.
